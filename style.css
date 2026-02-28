@@ -1,0 +1,59 @@
+
+ body{
+ 	overflow-x: hidden;
+ }
+ .wapper-row{
+		 	width: 100%;
+		 	height: auto;
+		 	padding-left: 10%;
+		 	padding-right: 10%;
+		 }
+		 .wapper-button{
+             background: red;
+             padding: 10px;
+             width: 70%;
+		 }
+		 .btn{
+		 	padding-left: 10px;
+		 	padding-right: 10px;
+		 	padding-top: 5px;
+		 	padding-top: 5px;
+		 }
+		 .hide{
+			    display: none !important;
+			}
+		 .show{
+		 	display: block;
+		 }
+
+		 .sales-table{
+		 	float: left;
+		 }
+
+		 .sales-form{
+		 	width: 20%;
+		 	background: #DDD;
+		 	float: left;
+		 	padding:7px 20px;
+		 }
+
+		 .sales-table{
+		 	width: 78%;
+		 	float: left;
+		 	overflow-y: scroll;
+		 	text-align: center;
+		 }
+		 .sales-div{
+		 	width: 100%;
+		 	float: left;
+		 }
+
+		 .myInput{
+             padding:7px;
+             margin-bottom: 7px;
+		 }
+		 .sales-table{
+		 	border: 1px solid #DDD;
+		 	width: 70%;
+		 	padding: 5px;
+		 }
